@@ -1,0 +1,31 @@
+id,provenance_tag,category,claim_or_theorem,source_file,line_or_range,verification_method,result_or_axioms,status
+B1-01,[UPSTREAM-RH],statement,RiemannHypothesis exact match to Mathlib,upstream/riemann-hypothesis/src/Statements.lean,1-60,live lean #print axioms,propext Classical.choice Quot.sound,VERIFIED_LOCAL
+B1-02,[UPSTREAM-RH],theorem,New.zeros_on_line,upstream/riemann-hypothesis/src/New/Main.lean,35-39,InfoTree + #print axioms,13 tactics 0 errs; standard axioms,VERIFIED_LOCAL
+B1-03,[UPSTREAM-RH],theorem,New.zeta_zeros_on_line,upstream/riemann-hypothesis/src/New/Main.lean,44-48,InfoTree + #print axioms,13 tactics 0 errs; standard axioms,VERIFIED_LOCAL
+B1-04,[UPSTREAM-RH],theorem,New.eventually_primeRemainder_le_mul_rpow (128*phi+32),upstream/riemann-hypothesis/src/New/Reduction/OneSidedBound.lean,137-170,InfoTree trace,164 tactics 0 errs; constant 128*phi(q0)+32,VERIFIED_LOCAL
+B1-05,[UPSTREAM-RH],theorem,New.grh (all Dirichlet chars incl. imprimitive),upstream/riemann-hypothesis/src/New/Reduction/OneSidedBound.lean,174-204,live lean #print axioms,propext Classical.choice Quot.sound,VERIFIED_LOCAL
+B1-06,[UPSTREAM-RH],theorem,New.Data.integral_forms_long (mult 3),upstream/riemann-hypothesis/src/New/Determinant/Twist/LongForms.lean,324-332,InfoTree trace,122 tactics 0 errs; mult 3,VERIFIED_LOCAL
+B1-07,[UPSTREAM-RH],architecture,818 files / 479102 LOC / max depth 42 / max fan-in 64,reports/03_metrics.csv,2-13,static AST/import scan,TauCeti=1615 Aesop=36,VERIFIED_LOCAL
+B1-08,[UPSTREAM-RH],infotree,10 core bridge InfoTree traces,artifacts/tactic_traces/branch_a/bridges_summary.json,1-122,Lean 4.38 InfoTree,2194 tactics 0 errs,VERIFIED_LOCAL
+B2-01,[UPSTREAM-OAI],statement,RiemannHypothesis exact match; GRH primitive-only; ERH/Hecke/Artin,reports/01b_statement_audit.md,1-120,static audit + sparse closure,"1,080 static + 2 public meta import (Simplex, AppKey) = 1,082 build closure; missing=0; external_top=[]",VERIFIED_STATIC_AND_BUILD
+B2-02,[UPSTREAM-OAI],kernel,6 ERH/GRH/RH theorems #print axioms,artifacts/colab_branch_b/branch_b_axioms_verified.log,Colab Cell 6,Colab Pro Lean 4.34.1,"6/6 clean (standard axioms only: propext, Classical.choice, Quot.sound)",VERIFIED_COLAB_PRO
+B2-03,[UPSTREAM-OAI],build,ERH.Main + ERH.FormalConjectures lake build,artifacts/colab_branch_b/branch_b_build_metrics.json,Colab Cell 5,Colab Pro Lean 4.34.1,exit 0 ([10005/10005]; 975.22 s initial + 117.83 s resume; 50.99 GB RAM),VERIFIED_COLAB_PRO
+B2-04,[UPSTREAM-OAI],infotree,48 spine files InfoTree traces,artifacts/colab_branch_b/tactic_traces/branch_b_spine_timings.json,Colab Cell 7,Colab Pro Lean 4.34.1,"48 files, 4547 tactics, 0 errors, 483.21 s (51 GB RAM; /usr/bin/time absent)",VERIFIED_COLAB_PRO
+B2-05,[UPSTREAM-OAI],architecture,"1,080 static + 2 public meta import (Simplex, AppKey) = 1,082 build closure / 199561 static LOC / max depth 31 / max fan-in 25",reports/03_metrics.csv,2-13,static AST/import scan + Colab build,TauCeti=0 Aesop=0 scl=90 diag_bound=157,VERIFIED_LOCAL_AND_COLAB
+O1-01,[ORIGINAL],theorem,OriginalExtensions.eventually_natFloor_rpow_le_mul_rpow,lean/TighterBounds.lean,25-49,lake env lean + #print axioms,propext Classical.choice Quot.sound,VERIFIED_LOCAL
+O1-02,[ORIGINAL],theorem,OriginalExtensions.eventually_primeRemainder_le_sharp (64*phi+3+eta),lean/TighterBounds.lean,55-113,lake env lean + #print axioms,propext Classical.choice Quot.sound,VERIFIED_LOCAL
+O1-03,[ORIGINAL],theorem,OriginalExtensions.integral_forms_long_explicit_two_b,lean/TighterBounds.lean,119-125,lake env lean + #print axioms,propext Classical.choice Quot.sound,VERIFIED_LOCAL
+O1-04,[ORIGINAL],theorem,OriginalExtensions.integral_forms_long_sharp (mult 2),lean/TighterBounds.lean,131-139,lake env lean + #print axioms,propext Classical.choice Quot.sound,VERIFIED_LOCAL
+O2-01,[ORIGINAL],theorem,zero_re_eq_half_of_symmetric_right_nonvanishing,lean/ImprimitiveAndReflection.lean,42-51,pure-Mathlib LEAN_PATH + #print axioms,propext Classical.choice Quot.sound,VERIFIED_LOCAL
+O2-02,[ORIGINAL],theorem,eulerFactor_ne_zero_of_re_pos,lean/ImprimitiveAndReflection.lean,55-72,pure-Mathlib LEAN_PATH + #print axioms,propext Classical.choice Quot.sound,VERIFIED_LOCAL
+O2-03,[ORIGINAL],theorem,DirichletCharacter.LFunction_eq_zero_iff_primitive_of_re_pos,lean/ImprimitiveAndReflection.lean,90-101,pure-Mathlib LEAN_PATH + #print axioms,propext Classical.choice Quot.sound,VERIFIED_LOCAL
+O2-04,[ORIGINAL],theorem,DirichletCharacter.conj_LFunction_eq_inv,lean/ImprimitiveAndReflection.lean,139-171,pure-Mathlib LEAN_PATH + #print axioms,propext Classical.choice Quot.sound,VERIFIED_LOCAL
+O2-05,[ORIGINAL],theorem,DirichletCharacter.imprimitive_GRH_of_primitive_right_half_plane,lean/ImprimitiveAndReflection.lean,191-225,pure-Mathlib LEAN_PATH + #print axioms,propext Classical.choice Quot.sound,VERIFIED_LOCAL
+O2-06,[ORIGINAL],theorem,riemannHypothesis_of_primitive_right_half_plane,lean/ImprimitiveAndReflection.lean,231-256,pure-Mathlib LEAN_PATH + #print axioms,propext Classical.choice Quot.sound,VERIFIED_LOCAL
+O3-01,[ORIGINAL],benchmark,Farkas exact Q vs float (n=10 m=20),artifacts/feasibility_benchmark_results.json,7-16,Python benchmark,0.155ms vs 0.013ms (12.37x slower),VERIFIED_LOCAL
+O3-02,[ORIGINAL],benchmark,Farkas exact Q vs float (n=25 m=50),artifacts/feasibility_benchmark_results.json,17-26,Python benchmark,0.828ms vs 0.050ms (16.42x slower),VERIFIED_LOCAL
+O3-03,[ORIGINAL],benchmark,Farkas exact Q vs float (n=50 m=100),artifacts/feasibility_benchmark_results.json,27-36,Python benchmark,3.296ms vs 0.183ms (17.97x slower),VERIFIED_LOCAL
+O3-04,[ORIGINAL],benchmark,Farkas exact Q vs float (n=100 m=200),artifacts/feasibility_benchmark_results.json,37-46,Python benchmark,13.039ms vs 0.735ms (17.73x slower),VERIFIED_LOCAL
+O3-05,[ORIGINAL],benchmark,GaussianPolar RB width (d=4 m=16),artifacts/feasibility_benchmark_results.json,53-64,Python benchmark,var reduction 6.176x,VERIFIED_LOCAL
+O3-06,[ORIGINAL],benchmark,GaussianPolar RB width (d=16 m=16),artifacts/feasibility_benchmark_results.json,65-76,Python benchmark,var reduction 1.575x,VERIFIED_LOCAL
+O3-07,[ORIGINAL],benchmark,GaussianPolar RB width (d=64 m=16),artifacts/feasibility_benchmark_results.json,77-88,Python benchmark,var reduction 1.079x,VERIFIED_LOCAL

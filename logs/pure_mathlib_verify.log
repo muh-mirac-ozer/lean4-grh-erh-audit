@@ -1,0 +1,13 @@
+=== MATHLIB PR Pure-Mathlib Bridge STRICT PURE-MATHLIB VERIFICATION ===
+EXCLUDED_MATCHES=0
+'zero_re_eq_half_of_symmetric_right_nonvanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'eulerFactor_ne_zero_of_re_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirichletCharacter.LFunction_eq_zero_iff_primitive_of_re_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DirichletCharacter.conj_LFunction_eq_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirichletCharacter.imprimitive_GRH_of_primitive_right_half_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'riemannHypothesis_of_primitive_right_half_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

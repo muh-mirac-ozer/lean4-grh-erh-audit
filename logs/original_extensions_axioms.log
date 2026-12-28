@@ -1,0 +1,24 @@
+=== Pure-Mathlib Bridge: STRICT PURE-MATHLIB CHECK (GRH + TauCeti STRIPPED FROM LEAN_PATH) ===
+EXCLUDED_MATCHES=0
+'OriginalExtensions.zero_re_eq_half_of_symmetric_right_nonvanishing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalExtensions.eulerFactor_ne_zero_of_re_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalExtensions.LFunction_eq_zero_iff_primitive_of_re_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalExtensions.conj_LFunction_eq_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalExtensions.imprimitive_GRH_of_primitive_right_half_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalExtensions.riemannHypothesis_of_primitive_right_half_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Pure-Mathlib Bridge_PURE_MATHLIB_EXIT=0
+
+=== Bound Tightening: TIGHTER BOUNDS #print axioms (AGAINST PREBUILT BRANCH A OLEANS) ===
+'OriginalExtensions.eventually_natFloor_rpow_le_mul_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalExtensions.eventually_primeRemainder_le_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalExtensions.integral_forms_long_explicit_two_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalExtensions.integral_forms_long_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bound Tightening_EXIT=0

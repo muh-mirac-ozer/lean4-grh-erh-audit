@@ -1,0 +1,28 @@
+'OAI.NumberTheory.ExtendedRiemannHypothesis.dedekindZeta_criticalLine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OAI.NumberTheory.ExtendedRiemannHypothesis.riemannHypothesis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OAI.NumberTheory.ExtendedRiemannHypothesis.exists_heckeLFunction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OAI.NumberTheory.ExtendedRiemannHypothesis.exists_artinLFunction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OAI.NumberTheory.GRH.generalized_riemann_hypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.NumberTheory.ERH.extended_riemann_hypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+def RiemannHypothesis : Prop :=
+∀ (s : ℂ), riemannZeta s = 0 → (¬∃ n, s = -2 * (↑n + 1)) → s ≠ 1 → s.re = 1 / 2
+def OAI.NumberTheory.GRH.trivialZeros : {q : ℕ} → DirichletCharacter ℂ q → Set ℤ :=
+fun {q} χ =>
+  if q = 1 then {x | ∃ n, -2 * (↑n + 1) = x} else if χ.Odd then {x | ∃ n, -2 * ↑n - 1 = x} else {x | ∃ n, -2 * ↑n = x}
+def OAI.NumberTheory.ERH.IsDedekindZeta.{u_1} : (K : Type u_1) → [inst : Field K] → [NumberField K] → (ℂ → ℂ) → Prop :=
+fun K [Field K] [NumberField K] Z =>
+  DifferentiableOn ℂ Z {1}ᶜ ∧ ∀ (s : ℂ), 1 < s.re → Z s = NumberField.dedekindZeta K s
+def OAI.NumberTheory.ERH.ExtendedRiemannHypothesis.{u_1} : (K : Type u_1) → [inst : Field K] → [NumberField K] → Prop :=
+fun K [Field K] [NumberField K] =>
+  ∀ (Z : ℂ → ℂ), OAI.NumberTheory.ERH.IsDedekindZeta K Z → ∀ (s : ℂ), 0 < s.re → s.re < 1 → Z s = 0 → s.re = 1 / 2
+def NumberField.dedekindZeta.{u_1} : (K : Type u_1) → [inst : Field K] → [NumberField K] → ℂ → ℂ :=
+fun K [Field K] [NumberField K] s => LSeries (fun n => ↑(Nat.card { I // Ideal.absNorm I = n })) s
+

@@ -1,0 +1,20 @@
+{
+  "branch": "upstream_openai_erh",
+  "commit": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+  "toolchain": "leanprover/lean4:v4.34.1",
+  "mathlib_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "cmd": [
+    "lake",
+    "build",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Main",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.FormalConjectures"
+  ],
+  "ram_gb": 50.99,
+  "targets": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Main",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.FormalConjectures"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 117.83,
+  "log_lines": 69
+}
